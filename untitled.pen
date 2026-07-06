@@ -1,0 +1,3730 @@
+{
+  "version": "2.14",
+  "children": [
+    {
+      "type": "frame",
+      "id": "rhHh1",
+      "x": 0,
+      "y": -820,
+      "name": "Components",
+      "gap": 40,
+      "children": [
+        {
+          "type": "frame",
+          "id": "Jzbsy",
+          "name": "StatusBar",
+          "reusable": true,
+          "width": 390,
+          "height": 56,
+          "fill": "$paper",
+          "padding": [
+            0,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "tp6tr",
+              "name": "Time",
+              "fill": "$ink",
+              "content": "9:41",
+              "fontFamily": "$font-mono",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "g3dE0G",
+              "name": "Icons",
+              "gap": 6,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "Q5nGR",
+                  "name": "Signal",
+                  "width": 15,
+                  "height": 15,
+                  "icon": "signal",
+                  "library": "lucide",
+                  "fill": "$ink"
+                },
+                {
+                  "type": "icon",
+                  "id": "k6kxR7",
+                  "name": "Wifi",
+                  "width": 15,
+                  "height": 15,
+                  "icon": "wifi",
+                  "library": "lucide",
+                  "fill": "$ink"
+                },
+                {
+                  "type": "icon",
+                  "id": "SeYJw",
+                  "name": "Battery",
+                  "width": 17,
+                  "height": 17,
+                  "icon": "battery-full",
+                  "library": "lucide",
+                  "fill": "$ink"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "f094S",
+          "name": "WifiStrip",
+          "reusable": true,
+          "width": 390,
+          "fill": "$signal",
+          "gap": 10,
+          "padding": [
+            11,
+            20
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "XpNcl",
+              "name": "Code",
+              "fill": "$signal-text",
+              "content": "WIFI",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "p6G3yl",
+              "name": "Label",
+              "fill": "$signal-text",
+              "content": "Conectarse: PACIFICO2_WIFI",
+              "fontFamily": "$font-body",
+              "fontSize": 13,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ERxI7",
+          "name": "HeaderBar",
+          "reusable": true,
+          "width": 390,
+          "fill": "$paper",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "padding": [
+            16,
+            20
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "jxkWc",
+              "name": "Home",
+              "fill": "$ink",
+              "content": "Inicio",
+              "fontFamily": "$font-body",
+              "fontSize": 14,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "YUVDv",
+              "name": "Lang",
+              "fill": "$ink-muted",
+              "content": "EN",
+              "fontFamily": "$font-mono",
+              "fontSize": 13,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UaB5D",
+          "name": "ModulePlate",
+          "reusable": true,
+          "width": 390,
+          "fill": "$paper",
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "gap": 14,
+          "padding": [
+            18,
+            20
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "rectangle",
+              "id": "pTuVl",
+              "name": "Accent",
+              "fill": "$signal",
+              "width": 3,
+              "height": 40
+            },
+            {
+              "type": "text",
+              "id": "H3m4l",
+              "name": "Code",
+              "fill": "$ink-muted",
+              "content": "AL",
+              "fontFamily": "$font-mono",
+              "fontSize": 13,
+              "fontWeight": "700",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "e895ej",
+              "name": "Label",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Mi Alojamiento",
+              "fontFamily": "$font-display",
+              "fontSize": 17,
+              "fontWeight": "600"
+            },
+            {
+              "type": "icon",
+              "id": "vaZwR",
+              "name": "Chevron",
+              "width": 18,
+              "height": 18,
+              "icon": "chevron-right",
+              "library": "lucide",
+              "fill": "$ink-muted"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "JjPkx",
+          "name": "ActionButton",
+          "reusable": true,
+          "width": 358,
+          "fill": "$paper",
+          "cornerRadius": 4,
+          "stroke": "$line",
+          "strokeWidth": 1,
+          "gap": 8,
+          "padding": [
+            13,
+            16
+          ],
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "icon",
+              "id": "EgaOV",
+              "name": "Icon",
+              "width": 16,
+              "height": 16,
+              "icon": "map-pin",
+              "library": "lucide",
+              "fill": "$signal"
+            },
+            {
+              "type": "text",
+              "id": "vZBFt",
+              "name": "Label",
+              "fill": "$ink",
+              "content": "Abrir en Google Maps",
+              "fontFamily": "$font-body",
+              "fontSize": 14,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "y9NO4",
+          "name": "DataRow",
+          "reusable": true,
+          "width": 358,
+          "gap": 8,
+          "children": [
+            {
+              "type": "text",
+              "id": "tni4r",
+              "name": "Marker",
+              "fill": "$signal",
+              "content": "›",
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "BK2Bi",
+              "name": "Value",
+              "fill": "$ink-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Dato informativo de la tarjeta.",
+              "lineHeight": 1.4,
+              "fontFamily": "$font-mono",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cmh8Q",
+          "name": "SectionHeader",
+          "reusable": true,
+          "width": 358,
+          "layout": "vertical",
+          "gap": 6,
+          "children": [
+            {
+              "type": "text",
+              "id": "kwiOQ",
+              "name": "Title",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Titulo de seccion",
+              "fontFamily": "$font-display",
+              "fontSize": 22,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "f7LcVZ",
+              "name": "Focus",
+              "fill": "$ink-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "TEXTO DE ENFOQUE DE LA SECCION",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "normal",
+              "letterSpacing": 0.5
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "F0rYl",
+          "name": "Card",
+          "reusable": true,
+          "width": 358,
+          "stroke": "$line",
+          "strokeWidth": {
+            "bottom": 1
+          },
+          "layout": "vertical",
+          "gap": 10,
+          "padding": [
+            16,
+            0
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "TUVnH",
+              "name": "Header",
+              "width": "fill_container",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon",
+                  "id": "AJCWm",
+                  "name": "Icon",
+                  "width": 20,
+                  "height": 20,
+                  "icon": "key-round",
+                  "library": "lucide",
+                  "fill": "$ink"
+                },
+                {
+                  "type": "text",
+                  "id": "vQYaF",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Titulo de tarjeta",
+                  "fontFamily": "$font-display",
+                  "fontSize": 16,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Y1Fl1",
+              "name": "Subtitle",
+              "fill": "$ink-muted",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Subtitulo de la tarjeta.",
+              "fontFamily": "$font-body",
+              "fontSize": 14,
+              "fontWeight": "500"
+            },
+            {
+              "type": "frame",
+              "id": "Xqj5z",
+              "name": "Image",
+              "width": "fill_container",
+              "height": 130,
+              "fill": "$ground",
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vMfVx",
+                  "name": "Caption",
+                  "fill": "$ink-muted",
+                  "content": "FOTO PROXIMAMENTE",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 10,
+                  "fontWeight": "normal",
+                  "letterSpacing": 0.5
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "b5vFIz",
+              "name": "DataRows",
+              "width": "fill_container",
+              "height": "fit_content(0)",
+              "layout": "vertical",
+              "gap": 6
+            },
+            {
+              "type": "text",
+              "id": "NfMTS",
+              "name": "Body",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Cuerpo de texto de la tarjeta con informacion relevante para el huesped.",
+              "lineHeight": 1.5,
+              "fontFamily": "$font-body",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "JL4Mg",
+              "name": "Actions",
+              "width": "fill_container",
+              "height": "fit_content(0)",
+              "layout": "vertical",
+              "gap": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "dxFgd",
+      "x": 0,
+      "y": 680,
+      "name": "Home (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "R3n7Sy",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "es0Fr",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "H6YFiU",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "VPNiB",
+          "name": "Content",
+          "width": "fill_container",
+          "fill": "$ground",
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            28,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "X071nk",
+              "name": "Eyebrow",
+              "fill": "$ink-muted",
+              "content": "GUÍA DEL HUÉSPED",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "S9H4i5",
+              "name": "Title",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Edificio Pacífico II",
+              "fontFamily": "$font-display",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "o3PK2Z",
+              "name": "Plates",
+              "width": "fill_container",
+              "fill": "$paper",
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "children": [
+                {
+                  "id": "IW0wS",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Mi Alojamiento",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "AL"
+                    },
+                    "e895ej": {
+                      "content": "Mi Alojamiento"
+                    }
+                  }
+                },
+                {
+                  "id": "ENbup",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Mi Barrio",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "BA"
+                    },
+                    "e895ej": {
+                      "content": "Mi Barrio"
+                    }
+                  }
+                },
+                {
+                  "id": "xZ5nx",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Mi Ciudad",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "CU"
+                    },
+                    "e895ej": {
+                      "content": "Mi Ciudad"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "N4G2t",
+      "x": 470,
+      "y": 680,
+      "name": "Mi Alojamiento (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "Od619",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "dSlf9",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "Tk0pb",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "SWl46",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "n4XEO5",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QnmNb",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "AL",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "K4zAK",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "content": "Mi Alojamiento",
+                  "fontFamily": "$font-display",
+                  "fontSize": 24,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "ekc6E",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Bienvenida y Check-In",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Bienvenida y Check-In"
+                },
+                "f7LcVZ": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "j1SiZ",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Bienvenida",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "key-round"
+                },
+                "vQYaF": {
+                  "content": "Bienvenida"
+                },
+                "Y1Fl1": {
+                  "content": "Gracias por hospedarte con nosotros."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Sigue estos pasos para ingresar: ubicacion de la caja de llaves, codigo de acceso, y como abrir la puerta principal."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "z1n0K",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Reglas de la Casa",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Reglas de la Casa"
+                },
+                "f7LcVZ": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "wDuiC",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Reglas de la Casa",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "shield"
+                },
+                "vQYaF": {
+                  "content": "Reglas de la Casa"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "type": "frame",
+                  "id": "m7QHah",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "zLh9S",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "No fumar"
+                        }
+                      }
+                    },
+                    {
+                      "id": "OSabW",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "No fiestas / No eventos"
+                        }
+                      }
+                    },
+                    {
+                      "id": "iPYGs",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Horarios de silencio"
+                        }
+                      }
+                    },
+                    {
+                      "id": "EXNDm",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Politica de mascotas (segun aplique)"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "b1Y1q",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Equipamiento y Manuales de Uso",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Equipamiento y Manuales de Uso"
+                },
+                "f7LcVZ": {
+                  "content": "PRESIONA CADA EQUIPO PARA VER INSTRUCCIONES VISUALES"
+                }
+              }
+            },
+            {
+              "id": "C1E19R",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Sistema de Agua Caliente",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "droplet"
+                },
+                "vQYaF": {
+                  "content": "Sistema de Agua Caliente"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Indicacion exacta de hacia donde girar la llave o como encender el calefon."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "i1wD3",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Uso de la Cocina",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "flame"
+                },
+                "vQYaF": {
+                  "content": "Uso de la Cocina"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Pasos rapidos para encender las hornillas o la induccion de forma segura."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "fxtqz",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Television (Smart TV)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "tv"
+                },
+                "vQYaF": {
+                  "content": "Television (Smart TV)"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Que control usar y como acceder a las plataformas de streaming."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "Z4GpFG",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Entretenimiento en Casa",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Entretenimiento en Casa"
+                },
+                "f7LcVZ": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "JECZD",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Juegos de Mesa",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "dices"
+                },
+                "vQYaF": {
+                  "content": "Juegos de Mesa"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Galeria de los juegos de mesa disponibles y su ubicacion fisica exacta."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "BBpO7",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Proceso de Check-Out",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Proceso de Check-Out"
+                },
+                "f7LcVZ": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "y5G5UH",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Antes de salir",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "clock"
+                },
+                "vQYaF": {
+                  "content": "Antes de salir"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "type": "frame",
+                  "id": "Jk7aw",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "j1o72M",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Hora maxima de salida"
+                        }
+                      }
+                    },
+                    {
+                      "id": "Kh3Zc",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Apagar luces y electrodomesticos"
+                        }
+                      }
+                    },
+                    {
+                      "id": "VN4Ef",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Donde depositar la basura y dejar las llaves"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "e2qpOZ",
+      "x": 940,
+      "y": 680,
+      "name": "Mi Barrio (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "HiTrx",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "zHIDo",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "zstj2",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "lofO9",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "W6BWV",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "IDZjW",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "BA",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "JDepH",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "content": "Mi Barrio",
+                  "fontFamily": "$font-display",
+                  "fontSize": 24,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "ANI1j",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Mi Ubicacion",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "map-pin"
+                },
+                "vQYaF": {
+                  "content": "Mi Ubicacion"
+                },
+                "Y1Fl1": {
+                  "content": "Edificio Pacifico II - Julio Vinueza y Manuel Coello, Cuenca, Ecuador"
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "d1SLD",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "sPemI",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Copiar Direccion",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "copy"
+                        },
+                        "vZBFt": {
+                          "content": "Copiar Direccion"
+                        }
+                      }
+                    },
+                    {
+                      "id": "dRMmz",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Como Llegar al Alojamiento",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "navigation"
+                        },
+                        "vZBFt": {
+                          "content": "Como Llegar al Alojamiento"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "LEyhT",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Compras de Emergencia (A pie)",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Compras de Emergencia (A pie)"
+                },
+                "f7LcVZ": {
+                  "content": "COSAS QUE RESOLVER EN MENOS DE 5 MINUTOS CAMINANDO"
+                }
+              }
+            },
+            {
+              "id": "us4ix",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Tienda de Abastos (Frente al edificio)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "shopping-cart"
+                },
+                "vQYaF": {
+                  "content": "Tienda de Abastos (Frente al edificio)"
+                },
+                "Y1Fl1": {
+                  "content": "Viveres, bebidas y snacks justo cruzando la calle."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "i2UVP4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "JyfrW",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir en Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir en Google Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "y2p6Ng",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Panaderia del Barrio (A 1 cuadra)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "croissant"
+                },
+                "vQYaF": {
+                  "content": "Panaderia del Barrio (A 1 cuadra)"
+                },
+                "Y1Fl1": {
+                  "content": "Pan fresco y opciones para el desayuno a pocos pasos."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "x4gQKS",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "M9gEQ8",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir en Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir en Google Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "oIM9w",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Farmacia (A 2 cuadras)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "pill"
+                },
+                "vQYaF": {
+                  "content": "Farmacia (A 2 cuadras)"
+                },
+                "Y1Fl1": {
+                  "content": "Medicamentos y articulos de cuidado personal cercanos."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "TNfC0",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "wzblI",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir en Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir en Google Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "vttQ6",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Donde Comer Cerca",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Donde Comer Cerca"
+                },
+                "f7LcVZ": {
+                  "content": "MITIGAR EL HAMBRE RAPIDO SIN SALIR DEL SECTOR"
+                }
+              }
+            },
+            {
+              "id": "ZqjKc",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Zona de Restaurantes (A 1.5 cuadras)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "utensils"
+                },
+                "vQYaF": {
+                  "content": "Zona de Restaurantes (A 1.5 cuadras)"
+                },
+                "Y1Fl1": {
+                  "content": "Variedad de platos tradicionales y almuerzos."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "NzYHn",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "Q4NKyv",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir en Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir en Google Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "u3eCN",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Polleria Local (A 2 cuadras)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "drumstick"
+                },
+                "vQYaF": {
+                  "content": "Polleria Local (A 2 cuadras)"
+                },
+                "Y1Fl1": {
+                  "content": "Pollo asado/broaster tradicional del sector."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "FjV24",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "j7TzW",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir en Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir en Google Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "kOhGJ",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Movilidad y Conectividad Urbana",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Movilidad y Conectividad Urbana"
+                },
+                "f7LcVZ": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "OcSc5",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Taxis y Aplicaciones",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "car"
+                },
+                "vQYaF": {
+                  "content": "Taxis y Aplicaciones"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "El alojamiento se encuentra en una calle publica de libre acceso. Puede tomar un taxi seguro en la puerta."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "bbIqW",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Parada de Bus - Linea 22 (A 3 cuadras)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "bus"
+                },
+                "vQYaF": {
+                  "content": "Parada de Bus - Linea 22 (A 3 cuadras)"
+                },
+                "Y1Fl1": {
+                  "content": "Conectividad directa hacia sectores clave del norte."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "kH3Aj",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "YqZk1",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver parada en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver parada en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "yzZDg",
+              "type": "ref",
+              "ref": "cmh8Q",
+              "name": "Grandes Superficies y Abastecimiento Mayor",
+              "width": "fill_container",
+              "descendants": {
+                "kwiOQ": {
+                  "content": "Grandes Superficies y Abastecimiento Mayor"
+                },
+                "f7LcVZ": {
+                  "content": "PARA COMPRAS GRANDES DE ESTANCIA LARGA (A ~1 KM)"
+                }
+              }
+            },
+            {
+              "id": "jhQYM",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Megatienda del Sur (A menos de 1 km)",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "shopping-cart"
+                },
+                "vQYaF": {
+                  "content": "Megatienda del Sur (A menos de 1 km)"
+                },
+                "Y1Fl1": {
+                  "content": "Megasupermercado ideal para compras completas."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "FXhOC",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "VNI7l",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir en Google Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir en Google Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "jHM5Y",
+      "x": 1410,
+      "y": 680,
+      "name": "Mi Ciudad - Hub (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "upV4C",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "ITEJr",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "JtmlJ",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "a2Q3z",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            28,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "n8b0y",
+              "name": "Eyebrow",
+              "fill": "$ink-muted",
+              "content": "CU — MI CIUDAD",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "wcDzn",
+              "name": "Title",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Cuenca",
+              "fontFamily": "$font-display",
+              "fontSize": 26,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "d9ioQM",
+              "name": "Plates",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "children": [
+                {
+                  "id": "cta1U",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Conectividad y Movilidad Urbana",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "3.1"
+                    },
+                    "e895ej": {
+                      "content": "Conectividad y Movilidad Urbana"
+                    }
+                  }
+                },
+                {
+                  "id": "AvIhV",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Pasaporte Gastronomico y Huecas",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "3.2"
+                    },
+                    "e895ej": {
+                      "content": "Pasaporte Gastronomico y Huecas"
+                    }
+                  }
+                },
+                {
+                  "id": "FTwyZ",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Experiencia Turistica y Descubrimiento",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "3.3"
+                    },
+                    "e895ej": {
+                      "content": "Experiencia Turistica y Descubrimiento"
+                    }
+                  }
+                },
+                {
+                  "id": "z4eY7S",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Manual de Seguridad y Asistencia",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "3.4"
+                    },
+                    "e895ej": {
+                      "content": "Manual de Seguridad y Asistencia"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "WjiqW",
+      "x": 1880,
+      "y": 680,
+      "name": "Mi Ciudad - Movilidad (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "l5S7k",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "yPoYY",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "xVmf6",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "y0Q1z7",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "c3Ldyv",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "E3rfj",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "3.1",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "YHdSf",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Movilidad Urbana",
+                  "fontFamily": "$font-display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "PbQQs",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "El Tranvia de Cuenca",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "train-front"
+                },
+                "vQYaF": {
+                  "content": "El Tranvia de Cuenca"
+                },
+                "Y1Fl1": {
+                  "content": "El medio mas rapido."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "type": "frame",
+                  "id": "dqRu5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "c0vJ1",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Costo: $0.40 sencillo / $0.35 con tarjeta"
+                        }
+                      }
+                    },
+                    {
+                      "id": "SUR6r",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Comprar boleto o validar tarjeta antes de subir"
+                        }
+                      }
+                    },
+                    {
+                      "id": "NkXZL",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Horario: 06:00 a 22:00"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "M09u2V",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "ZWfrB",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Parada mas cercana en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Parada mas cercana en Maps"
+                        }
+                      }
+                    },
+                    {
+                      "id": "ii0AH",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ruta completa del Tranvia",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "external-link"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ruta completa del Tranvia"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "JUcc8",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Autobuses Urbanos",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "bus"
+                },
+                "vQYaF": {
+                  "content": "Autobuses Urbanos"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "type": "frame",
+                  "id": "rnwRY",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "e5Mw1v",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Costo: $0.35 el pasaje"
+                        }
+                      }
+                    },
+                    {
+                      "id": "xyOSq",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Pago obligatorio con Tarjeta Urbania"
+                        }
+                      }
+                    },
+                    {
+                      "id": "kLyIY",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Linea 22 y Linea 2 (A 3 cuadras)"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "WnU9i",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "yo957",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Como moverme en bus (Moovit)",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "external-link"
+                        },
+                        "vZBFt": {
+                          "content": "Como moverme en bus (Moovit)"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "rRBZm",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Taxis y Aplicaciones",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "car"
+                },
+                "vQYaF": {
+                  "content": "Taxis y Aplicaciones"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Taxis amarillos seguros y legales; exigir taximetro de dia. Tambien operan apps de transporte privado."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "XQXE6",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "t8NQy",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Descargar Azuay Driver",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "external-link"
+                        },
+                        "vZBFt": {
+                          "content": "Descargar Azuay Driver"
+                        }
+                      }
+                    },
+                    {
+                      "id": "gMp3P",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Abrir Uber",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "external-link"
+                        },
+                        "vZBFt": {
+                          "content": "Abrir Uber"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "KCUzE",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Terminal y Aeropuerto",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "plane"
+                },
+                "vQYaF": {
+                  "content": "Terminal y Aeropuerto"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "La Terminal Terrestre y el Aeropuerto Mariscal Lamar quedan a corta distancia en taxi o bus."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "DM8hd",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "N94Iw",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ruta a la Terminal Terrestre",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ruta a la Terminal Terrestre"
+                        }
+                      }
+                    },
+                    {
+                      "id": "twLNo",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ruta al Aeropuerto Mariscal Lamar",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ruta al Aeropuerto Mariscal Lamar"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "JFo6s",
+      "x": 2350,
+      "y": 680,
+      "name": "Mi Ciudad - Gastronomia (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "l5Vxe8",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "ieuWE",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "EIUlX",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "qy6Ve",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "tOXUj",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "SAIfj",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "3.2",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "oqNn6",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Pasaporte Gastronomico",
+                  "fontFamily": "$font-display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "YU5gN",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Mercados Populares",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "shopping-basket"
+                },
+                "vQYaF": {
+                  "content": "Mercados Populares"
+                },
+                "Y1Fl1": {
+                  "content": "El corazon de la comida tipica."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Comida fresca, limpia, economica y con la sazon autentica de la ciudad."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "v1ESVs",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "nvFIa",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Mercado 10 de Agosto",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Mercado 10 de Agosto"
+                        }
+                      }
+                    },
+                    {
+                      "id": "vXbPE",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Mercado 3 de Noviembre",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Mercado 3 de Noviembre"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "Zc0Er",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Las Huecas del Mote",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "soup"
+                },
+                "vQYaF": {
+                  "content": "Las Huecas del Mote"
+                },
+                "Y1Fl1": {
+                  "content": "Sabor callejero y tradicional."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "El mote es el rey de la mesa cuencana. Paradas obligatorias que todo local conoce."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "Tkz3v",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "qrVRz",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Los Motes de la Jefatura",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Los Motes de la Jefatura"
+                        }
+                      }
+                    },
+                    {
+                      "id": "eYB0a",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Motes del Patio",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Motes del Patio"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "SzExf",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Restaurantes Emblematicos",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "wine"
+                },
+                "vQYaF": {
+                  "content": "Restaurantes Emblematicos"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Restaurantes de renombre que han llevado la gastronomia cuencana y de fusion a otro nivel."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "O6og8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "YGajK",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Tiesto's Cafe Restaurant",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Tiesto's Cafe Restaurant"
+                        }
+                      }
+                    },
+                    {
+                      "id": "dbE4w",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Raymipampa",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Raymipampa"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "H4BqiY",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "La Experiencia del Cuy Asado",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "flame"
+                },
+                "vQYaF": {
+                  "content": "La Experiencia del Cuy Asado"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "El plato patrimonial por excelencia de la region andina, preparado al carbon."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "LqxMK",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "jj2ds",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Restaurante Guajibamba",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Restaurante Guajibamba"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "QfTkG",
+      "x": 2820,
+      "y": 680,
+      "name": "Mi Ciudad - Turismo Hub (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "WTObp",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "H8xUvS",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "fA3uv",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "c5rPf",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 20,
+          "padding": [
+            28,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "zsFJr",
+              "name": "Eyebrow",
+              "fill": "$ink-muted",
+              "content": "3.3 — EXPERIENCIA TURISTICA",
+              "fontFamily": "$font-mono",
+              "fontSize": 11,
+              "fontWeight": "600",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "k0jZFD",
+              "name": "Title",
+              "fill": "$ink",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Descubrimiento Local",
+              "fontFamily": "$font-display",
+              "fontSize": 24,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "Ur0A8",
+              "name": "Plates",
+              "width": "fill_container",
+              "stroke": "$line",
+              "strokeWidth": 1,
+              "layout": "vertical",
+              "children": [
+                {
+                  "id": "rmbJV",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Los Imperdibles de Cuenca",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "A"
+                    },
+                    "e895ej": {
+                      "content": "Los Imperdibles de Cuenca"
+                    }
+                  }
+                },
+                {
+                  "id": "iSiEy",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Joyas Ocultas",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "B"
+                    },
+                    "e895ej": {
+                      "content": "Joyas Ocultas"
+                    }
+                  }
+                },
+                {
+                  "id": "d8ILpa",
+                  "type": "ref",
+                  "ref": "UaB5D",
+                  "name": "Consejos del Anfitrion",
+                  "width": "fill_container",
+                  "descendants": {
+                    "H3m4l": {
+                      "content": "C"
+                    },
+                    "e895ej": {
+                      "content": "Consejos del Anfitrion"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "qCK2G",
+      "x": 3290,
+      "y": 680,
+      "name": "Mi Ciudad - Imperdibles (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "nYSYB",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "rTQcn",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "YXgs4",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "IDR6I",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "fnfM0",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "sQAYH",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "3.3A",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "tiUhu",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Los Imperdibles de Cuenca",
+                  "fontFamily": "$font-display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "VvCNm",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Catedral y Parque Calderon",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "landmark"
+                },
+                "vQYaF": {
+                  "content": "Catedral y Parque Calderon"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "El corazon de la ciudad. Es obligatorio fotografiar sus iconicas cupulas celestes."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "DMHb8",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "z1BexD",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "KoivK",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "El Barranco y el Puente Roto",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "waves"
+                },
+                "vQYaF": {
+                  "content": "El Barranco y el Puente Roto"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "El paseo peatonal mas hermoso de Cuenca junto al rio Tomebamba, ideal al atardecer."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "ogBv6",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "Z6jMP",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "IyPzd",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Mirador de Turi",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "mountain"
+                },
+                "vQYaF": {
+                  "content": "Mirador de Turi"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "La mejor postal panoramica de la ciudad. Columpios extremos y restaurantes en la cima."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "RyjPJ",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "B9Gxt",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "TjNji",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Parque Nacional Cajas",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "trees"
+                },
+                "vQYaF": {
+                  "content": "Parque Nacional Cajas"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Naturaleza pura a 30 minutos de la ciudad. Senderismo entre lagunas glaciares."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "WIi4I",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "v3DnCl",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "XNfUQ",
+      "x": 3760,
+      "y": 680,
+      "name": "Mi Ciudad - Joyas Ocultas (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "QFm8P",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "oraFJ",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "GVXtK",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "QnHco",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "BDnRl",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QgKNL",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "3.3B",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "G1CuS",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Joyas Ocultas",
+                  "fontFamily": "$font-display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "uwtoe",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Parque Pumapungo",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "bird"
+                },
+                "vQYaF": {
+                  "content": "Parque Pumapungo"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Pasadizo hacia vestigios incas y jardin con plantas medicinales ancestrales y rescate de aves."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "RFSfh",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "z9mGYq",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "xdyxo",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Calle de las Herrerias",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "hammer"
+                },
+                "vQYaF": {
+                  "content": "Calle de las Herrerias"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Una de las calles mas antiguas de Cuenca, famosa por sus talleres de forja y comida tradicional."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "EvRL9",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "LSmZt",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "m4t9k",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Museo Sombreros Ortega",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "crown"
+                },
+                "vQYaF": {
+                  "content": "Museo Sombreros Ortega"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Recorrido gratuito para ver como se elaboran a mano los autenticos sombreros de paja toquilla."
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "EZ9l5",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "IcjYP",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Ver ubicacion en Maps",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Ver ubicacion en Maps"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "WTDK2",
+      "x": 4230,
+      "y": 680,
+      "name": "Mi Ciudad - Consejos (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "h0GI7",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "p7b559",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "zFhR8",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "Q1XZfL",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Q5mQaf",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "iOKCG",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "3.3C",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "kKJi8",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Consejos del Anfitrion",
+                  "fontFamily": "$font-display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "h20eg0",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "El Clima de Cuenca",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "cloud-rain"
+                },
+                "vQYaF": {
+                  "content": "El Clima de Cuenca"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Sol, lluvia y frio en un mismo dia. Sal siempre con chaqueta ligera y paraguas."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "lzf8v",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Cupulas de la Catedral",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "clock"
+                },
+                "vQYaF": {
+                  "content": "Cupulas de la Catedral"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Acceso $2 USD. Mejor horario 16:30, luz perfecta y menos afluencia de personas."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "uD0ho",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Los Domingos en la Ciudad",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "calendar"
+                },
+                "vQYaF": {
+                  "content": "Los Domingos en la Ciudad"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "content": "Museos y tiendas del Centro Historico cierran. Aprovecha para el Cajas o el rio Tomebamba."
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "oSvfk",
+      "x": 4700,
+      "y": 680,
+      "name": "Mi Ciudad - Seguridad (ES)",
+      "clip": true,
+      "width": 390,
+      "fill": "$paper",
+      "layout": "vertical",
+      "children": [
+        {
+          "id": "LAl4e",
+          "type": "ref",
+          "ref": "Jzbsy",
+          "name": "StatusBar",
+          "width": "fill_container"
+        },
+        {
+          "id": "scJ5K",
+          "type": "ref",
+          "ref": "f094S",
+          "name": "WifiStrip",
+          "width": "fill_container"
+        },
+        {
+          "id": "lam21",
+          "type": "ref",
+          "ref": "ERxI7",
+          "name": "HeaderBar",
+          "width": "fill_container"
+        },
+        {
+          "type": "frame",
+          "id": "Z2QBxu",
+          "name": "Content",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 18,
+          "padding": [
+            24,
+            20,
+            32,
+            20
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "Sg8ju",
+              "name": "PageHeader",
+              "width": "fill_container",
+              "gap": 10,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "rXVjB",
+                  "name": "Code",
+                  "fill": "$signal",
+                  "content": "3.4",
+                  "fontFamily": "$font-mono",
+                  "fontSize": 13,
+                  "fontWeight": "700",
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "C3KUh6",
+                  "name": "Title",
+                  "fill": "$ink",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Seguridad y Asistencia",
+                  "fontFamily": "$font-display",
+                  "fontSize": 22,
+                  "fontWeight": "700"
+                }
+              ]
+            },
+            {
+              "id": "H5nIOG",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Numeros de Emergencia",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "siren"
+                },
+                "vQYaF": {
+                  "content": "Numeros de Emergencia"
+                },
+                "Y1Fl1": {
+                  "content": "Lineas de asistencia disponibles las 24 horas."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "lbIRG",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "k4Iah",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Llamar al ECU 911",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "phone"
+                        },
+                        "vZBFt": {
+                          "content": "Llamar al ECU 911"
+                        }
+                      }
+                    },
+                    {
+                      "id": "YvM9s",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Llamar a la Policia Turistica",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "phone"
+                        },
+                        "vZBFt": {
+                          "content": "Llamar a la Policia Turistica"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "id": "SID44",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Consejos de Seguridad Ciudadana",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "eye"
+                },
+                "vQYaF": {
+                  "content": "Consejos de Seguridad Ciudadana"
+                },
+                "Y1Fl1": {
+                  "content": "Cuenca es una de las ciudades mas seguras del pais."
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "type": "frame",
+                  "id": "jL5Ja",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "e1QDwD",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Cuida mochilas y celulares en buses y mercados"
+                        }
+                      }
+                    },
+                    {
+                      "id": "OkGbY",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "De noche, regresa en taxi de aplicacion o amarillo registrado"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "oS58P",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Moneda, Pagos y Horarios",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "banknote"
+                },
+                "vQYaF": {
+                  "content": "Moneda, Pagos y Horarios"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "type": "frame",
+                  "id": "yTXHl",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 6,
+                  "children": [
+                    {
+                      "id": "hj0me",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Se usa el dolar americano; evita billetes de $50 o $100"
+                        }
+                      }
+                    },
+                    {
+                      "id": "JGwRg",
+                      "type": "ref",
+                      "ref": "y9NO4",
+                      "name": "DataRow",
+                      "width": "fill_container",
+                      "descendants": {
+                        "BK2Bi": {
+                          "content": "Horario comercial: 09:00 a 19:00, reducido domingos"
+                        }
+                      }
+                    }
+                  ]
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "enabled": false
+                }
+              }
+            },
+            {
+              "id": "wofV5",
+              "type": "ref",
+              "ref": "F0rYl",
+              "name": "Centros de Salud Cercanos",
+              "width": "fill_container",
+              "descendants": {
+                "AJCWm": {
+                  "icon": "cross"
+                },
+                "vQYaF": {
+                  "content": "Centros de Salud Cercanos"
+                },
+                "Y1Fl1": {
+                  "enabled": false
+                },
+                "Xqj5z": {
+                  "enabled": false
+                },
+                "b5vFIz": {
+                  "enabled": false
+                },
+                "NfMTS": {
+                  "enabled": false
+                },
+                "JL4Mg": {
+                  "type": "frame",
+                  "id": "y8o1R",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "id": "RqYIY",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Hospital Monte Sinai",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Hospital Monte Sinai"
+                        }
+                      }
+                    },
+                    {
+                      "id": "rnxQb",
+                      "type": "ref",
+                      "ref": "JjPkx",
+                      "name": "Hospital Santa Ines",
+                      "width": "fill_container",
+                      "descendants": {
+                        "EgaOV": {
+                          "icon": "map-pin"
+                        },
+                        "vZBFt": {
+                          "content": "Hospital Santa Ines"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "radius": {
+      "type": "number",
+      "value": 6
+    },
+    "gap-sm": {
+      "type": "number",
+      "value": 8
+    },
+    "gap-md": {
+      "type": "number",
+      "value": 16
+    },
+    "gap-lg": {
+      "type": "number",
+      "value": 28
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Inter"
+    },
+    "ink": {
+      "type": "color",
+      "value": "#14151A"
+    },
+    "ink-muted": {
+      "type": "color",
+      "value": "#6B6D76"
+    },
+    "paper": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "ground": {
+      "type": "color",
+      "value": "#F5F5F3"
+    },
+    "line": {
+      "type": "color",
+      "value": "#E4E4E0"
+    },
+    "signal": {
+      "type": "color",
+      "value": "#2545D6"
+    },
+    "signal-text": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "font-display": {
+      "type": "string",
+      "value": "Archivo"
+    },
+    "font-mono": {
+      "type": "string",
+      "value": "IBM Plex Mono"
+    }
+  },
+  "fileToken": "a5f6d3ca-a09b-4f07-80f3-8b506ba03d45"
+}
