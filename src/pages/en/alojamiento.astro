@@ -1,0 +1,21 @@
+---
+import Layout from "../../components/Layout.astro";
+import Section from "../../components/Section.astro";
+import Card from "../../components/Card.astro";
+import { alojamiento } from "../../data/alojamiento";
+
+const locale = "en" as const;
+---
+<Layout locale={locale} title={alojamiento.title[locale]}>
+  <div class="content">
+    <div class="page-header">
+      <span class="code">AL</span>
+      <h1>{alojamiento.title[locale]}</h1>
+    </div>
+    {alojamiento.submodules.map((sub) => (
+      <Section title={sub.title[locale]} focus={sub.focus?.[locale]}>
+        {sub.cards.map((card) => <Card card={card} locale={locale} />)}
+      </Section>
+    ))}
+  </div>
+</Layout>
