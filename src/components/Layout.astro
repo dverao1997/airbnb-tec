@@ -2,7 +2,7 @@
 import "../styles/global.css";
 import { Icon } from "astro-icon/components";
 import { t } from "../i18n/ui";
-import { getAlternatePath } from "../lib/i18nPath";
+import { getAlternatePath, getParentPath } from "../lib/i18nPath";
 import { site } from "../data/site";
 import type { Locale } from "../data/types";
 
@@ -16,6 +16,7 @@ const strings = t(locale);
 const alternateLocale: Locale = locale === "es" ? "en" : "es";
 const alternatePath = getAlternatePath(Astro.url.pathname, alternateLocale);
 const homePath = `/${locale}/`;
+const parentPath = getParentPath(Astro.url.pathname);
 ---
 <html lang={locale}>
   <head>
@@ -41,7 +42,14 @@ const homePath = `/${locale}/`;
       <span data-copy-label>{strings.wifiButton}: {site.wifiNetwork}</span>
     </button>
     <header class="header-bar">
-      <a class="home-link" href={homePath}>{strings.home}</a>
+      <div class="nav-left">
+        {parentPath && (
+          <a class="back-link" href={parentPath} aria-label={strings.back}>
+            <Icon name="lucide:chevron-left" width="18" height="18" />
+          </a>
+        )}
+        <a class="home-link" href={homePath}>{strings.home}</a>
+      </div>
       <a class="lang-link" href={alternatePath}>{alternateLocale.toUpperCase()}</a>
     </header>
     <main>
