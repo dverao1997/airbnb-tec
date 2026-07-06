@@ -16,9 +16,9 @@ const locale = "es" as const;
     <div class="card">
       <p class="card-subtitle">{site.address}</p>
       <div class="card-actions">
-        <a class="button-outline" data-copy-value={site.address} data-copy-success="¡Copiado!">
-          Copiar dirección
-        </a>
+        <button type="button" class="button-outline" data-copy-value={site.address} data-copy-success="¡Copiado!">
+          <span data-copy-label>Copiar dirección</span>
+        </button>
         <a class="button-outline" href={site.mapsUrl} target="_blank" rel="noopener noreferrer">
           Cómo llegar al alojamiento
         </a>
