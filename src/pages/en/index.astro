@@ -1,0 +1,22 @@
+---
+import Layout from "../../components/Layout.astro";
+import ModulePlate from "../../components/ModulePlate.astro";
+
+const locale = "en" as const;
+const modules = [
+  { code: "AL", href: "/en/alojamiento/", label: "My Accommodation" },
+  { code: "BA", href: "/en/barrio/", label: "My Neighborhood" },
+  { code: "CU", href: "/en/ciudad/", label: "My City" },
+];
+---
+<Layout locale={locale} title="Home">
+  <div class="hero">
+    <span class="eyebrow">GUEST GUIDE</span>
+    <h1>Edificio Pacífico II</h1>
+    <div class="plates">
+      {modules.map((m) => (
+        <ModulePlate href={m.href} code={m.code} label={m.label} />
+      ))}
+    </div>
+  </div>
+</Layout>
