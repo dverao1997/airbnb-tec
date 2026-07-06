@@ -1,0 +1,26 @@
+---
+import Layout from "../../../components/Layout.astro";
+import ModulePlate from "../../../components/ModulePlate.astro";
+import { ciudad } from "../../../data/ciudad";
+
+const locale = "en" as const;
+const subtopics = [
+  { code: "3.1", href: "/en/ciudad/movilidad/", label: "Urban Mobility & Connectivity" },
+  { code: "3.2", href: "/en/ciudad/gastronomia/", label: "Gastronomic Passport & Local Gems" },
+  { code: "3.3", href: "/en/ciudad/turismo/", label: "Tourist Experience & Discovery" },
+  { code: "3.4", href: "/en/ciudad/seguridad/", label: "Safety & Assistance Guide" },
+];
+---
+<Layout locale={locale} title={ciudad.title[locale]}>
+  <div class="content">
+    <div class="page-header">
+      <span class="code">CU</span>
+      <h1>{ciudad.title[locale]}</h1>
+    </div>
+    <div class="plates">
+      {subtopics.map((s) => (
+        <ModulePlate href={s.href} code={s.code} label={s.label} />
+      ))}
+    </div>
+  </div>
+</Layout>

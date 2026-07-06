@@ -1,0 +1,24 @@
+---
+import Layout from "../../../../components/Layout.astro";
+import ModulePlate from "../../../../components/ModulePlate.astro";
+
+const locale = "en" as const;
+const subtopics = [
+  { code: "A", href: "/en/ciudad/turismo/imperdibles/", label: "Cuenca's Must-Sees" },
+  { code: "B", href: "/en/ciudad/turismo/joyas/", label: "Hidden Gems" },
+  { code: "C", href: "/en/ciudad/turismo/consejos/", label: "Host's Golden Tips" },
+];
+---
+<Layout locale={locale} title="Tourist Experience">
+  <div class="content">
+    <div class="page-header">
+      <span class="code">3.3</span>
+      <h1>Local Discovery</h1>
+    </div>
+    <div class="plates">
+      {subtopics.map((s) => (
+        <ModulePlate href={s.href} code={s.code} label={s.label} />
+      ))}
+    </div>
+  </div>
+</Layout>
