@@ -1,0 +1,33 @@
+---
+import Layout from "../../components/Layout.astro";
+import Section from "../../components/Section.astro";
+import Card from "../../components/Card.astro";
+import { barrio } from "../../data/barrio";
+import { site } from "../../data/site";
+
+const locale = "es" as const;
+---
+<Layout locale={locale} title={barrio.title[locale]}>
+  <div class="content">
+    <div class="page-header">
+      <span class="code">BA</span>
+      <h1>{barrio.title[locale]}</h1>
+    </div>
+    <div class="card">
+      <p class="card-subtitle">{site.address}</p>
+      <div class="card-actions">
+        <a class="button-outline" data-copy-value={site.address} data-copy-success="¡Copiado!">
+          Copiar dirección
+        </a>
+        <a class="button-outline" href={site.mapsUrl} target="_blank" rel="noopener noreferrer">
+          Cómo llegar al alojamiento
+        </a>
+      </div>
+    </div>
+    {barrio.submodules.map((sub) => (
+      <Section title={sub.title[locale]} focus={sub.focus?.[locale]}>
+        {sub.cards.map((card) => <Card card={card} locale={locale} />)}
+      </Section>
+    ))}
+  </div>
+</Layout>
