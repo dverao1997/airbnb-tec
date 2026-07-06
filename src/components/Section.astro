@@ -1,0 +1,12 @@
+---
+interface Props {
+  title: string;
+  focus?: string;
+}
+const { title, focus } = Astro.props;
+---
+<section class="content-section">
+  <h2 class="section-title">{title}</h2>
+  {focus && <p class="section-focus">{focus}</p>}
+  <slot />
+</section>

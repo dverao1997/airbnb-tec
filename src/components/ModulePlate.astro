@@ -1,0 +1,16 @@
+---
+import { Icon } from "astro-icon/components";
+
+interface Props {
+  href: string;
+  code: string;
+  label: string;
+}
+const { href, code, label } = Astro.props;
+---
+<a class="plate" href={href}>
+  <span class="accent"></span>
+  <span class="code">{code}</span>
+  <span class="label">{label}</span>
+  <Icon class="chevron" name="lucide:chevron-right" width="18" height="18" />
+</a>

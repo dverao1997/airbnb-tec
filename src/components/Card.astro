@@ -1,0 +1,46 @@
+---
+import { Icon } from "astro-icon/components";
+import type { InfoCard, Locale } from "../data/types";
+import ActionButton from "./ActionButton.astro";
+
+interface Props {
+  card: InfoCard;
+  locale: Locale;
+}
+const { card, locale } = Astro.props;
+const title = card.title[locale];
+const subtitle = card.subtitle?.[locale];
+const body = card.body?.[locale];
+const pills = card.pills?.map((p) => p[locale]) ?? [];
+const caption = locale === "es" ? "FOTO PRÓXIMAMENTE" : "PHOTO COMING SOON";
+---
+<article class="card">
+  <div class="card-header">
+    <Icon class="icon" name={`lucide:${card.icon}`} width="20" height="20" />
+    <h3>{title}</h3>
+  </div>
+  {subtitle && <p class="card-subtitle">{subtitle}</p>}
+  {card.image !== undefined && (
+    <div class="card-image">
+      <span class="caption">{caption}</span>
+    </div>
+  )}
+  {pills.length > 0 && (
+    <div class="data-rows">
+      {pills.map((pill) => (
+        <div class="data-row">
+          <span class="marker">›</span>
+          <span class="value">{pill}</span>
+        </div>
+      ))}
+    </div>
+  )}
+  {body && <p class="card-body">{body}</p>}
+  {card.actions.length > 0 && (
+    <div class="card-actions">
+      {card.actions.map((action) => (
+        <ActionButton action={action} locale={locale} />
+      ))}
+    </div>
+  )}
+</article>

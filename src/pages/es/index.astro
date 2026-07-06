@@ -1,11 +1,47 @@
 ---
 import Layout from "../../components/Layout.astro";
+import ModulePlate from "../../components/ModulePlate.astro";
+import Section from "../../components/Section.astro";
+import Card from "../../components/Card.astro";
+import type { InfoCard } from "../../data/types";
 
 const locale = "es" as const;
+
+const sampleCard: InfoCard = {
+  id: "sample",
+  icon: "key-round",
+  title: { es: "Tarjeta de prueba", en: "Sample card" },
+  subtitle: { es: "Subtítulo de prueba", en: "Sample subtitle" },
+  body: { es: "Cuerpo de prueba.", en: "Sample body." },
+  pills: [{ es: "Dato de prueba", en: "Sample data" }],
+  actions: [
+    {
+      type: "maps",
+      icon: "map-pin",
+      label: { es: "Abrir en Google Maps", en: "Open in Google Maps" },
+      value: "https://maps.google.com/?q=test",
+    },
+    {
+      type: "tel",
+      icon: "phone",
+      label: { es: "Llamar", en: "Call" },
+      value: "+593000000",
+    },
+    {
+      type: "copy",
+      icon: "copy",
+      label: { es: "Copiar", en: "Copy" },
+      value: "texto-de-prueba",
+    },
+  ],
+};
 ---
 <Layout locale={locale} title="Inicio">
   <div class="content">
     <h1>Guía Digital</h1>
-    <p>Página de prueba (Task 4) — el Task 6 la reemplaza con el contenido real.</p>
+    <ModulePlate href="/es/alojamiento/" code="AL" label="Mi Alojamiento" />
+    <Section title="Sección de prueba" focus="Foco de prueba">
+      <Card card={sampleCard} locale={locale} />
+    </Section>
   </div>
 </Layout>

@@ -1,0 +1,40 @@
+---
+import { Icon } from "astro-icon/components";
+import type { ExternalLink, Locale } from "../data/types";
+import { t } from "../i18n/ui";
+
+interface Props {
+  action: ExternalLink;
+  locale: Locale;
+}
+const { action, locale } = Astro.props;
+const strings = t(locale);
+const label = action.label[locale];
+
+let href = "#";
+let extraAttrs: Record<string, string> = {};
+
+switch (action.type) {
+  case "maps":
+    href = action.value;
+    extraAttrs = { target: "_blank", rel: "noopener noreferrer" };
+    break;
+  case "tel":
+    href = `tel:${action.value}`;
+    break;
+  case "url":
+    href = action.value;
+    extraAttrs = { target: "_blank", rel: "noopener noreferrer" };
+    break;
+  case "copy":
+    extraAttrs = {
+      "data-copy-value": action.value,
+      "data-copy-success": strings.copied,
+    };
+    break;
+}
+---
+<a class="button-outline" href={href} {...extraAttrs}>
+  <Icon class="icon" name={`lucide:${action.icon}`} width="16" height="16" />
+  {label}
+</a>
