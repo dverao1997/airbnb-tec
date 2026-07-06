@@ -1,0 +1,54 @@
+---
+import "../styles/global.css";
+import { Icon } from "astro-icon/components";
+import { t } from "../i18n/ui";
+import { getAlternatePath } from "../lib/i18nPath";
+import { site } from "../data/site";
+import type { Locale } from "../data/types";
+
+interface Props {
+  locale: Locale;
+  title: string;
+}
+
+const { locale, title } = Astro.props;
+const strings = t(locale);
+const alternateLocale: Locale = locale === "es" ? "en" : "es";
+const alternatePath = getAlternatePath(Astro.url.pathname, alternateLocale);
+const homePath = `/${locale}/`;
+---
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — {site.name}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <button
+      class="wifi-strip"
+      type="button"
+      data-copy-value={site.wifiPassword}
+      data-copy-success="✅"
+    >
+      <Icon name="lucide:wifi" width="16" height="16" />
+      <span class="code">WIFI</span>
+      <span>{strings.wifiButton}: {site.wifiNetwork}</span>
+    </button>
+    <header class="header-bar">
+      <a class="home-link" href={homePath}>{strings.home}</a>
+      <a class="lang-link" href={alternatePath}>{alternateLocale.toUpperCase()}</a>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <script>
+      import "../scripts/copyToClipboard";
+    </script>
+  </body>
+</html>
